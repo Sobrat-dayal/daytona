@@ -1,3 +1,9 @@
+[**View the Daytona fork overview ↗**](https://sobrat-daytona.vercel.app) · [Deployment guide](deploy/vercel/HOSTING.md)
+
+This static page describes the fork. Running sandboxes requires a separate host.
+
+---
+
 <div align="center">
 
 [![Documentation](https://img.shields.io/github/v/release/daytonaio/docs?label=Docs&color=23cc71)](https://www.daytona.io/docs)
